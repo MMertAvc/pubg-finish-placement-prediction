@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+logs.log
+
+# Large dataset files (exceed GitHub 100 MB limit) — download from Kaggle
+train_V2.csv
+test_V2.csv
